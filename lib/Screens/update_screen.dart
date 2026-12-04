@@ -25,7 +25,7 @@ class UpdateScreen extends StatelessWidget {
           SizedBox(height: 20),
           TextButton(
             onPressed: () {
-              if (newT.trim().isEmpty) {
+              if (newT.trim().isNotEmpty) {
                 pro.update(upTxt: newT, id: id);
               }
               Navigator.pop(context);
