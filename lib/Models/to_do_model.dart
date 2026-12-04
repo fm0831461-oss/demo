@@ -32,7 +32,7 @@ class ToDoModel {
         )
         .toList();
     return ToDoModel(
-      tasks: json["tasks"],
+      tasks: tempList,
       message: json["message"],
       status: json["status"],
     );

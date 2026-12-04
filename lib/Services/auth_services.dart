@@ -1,6 +1,5 @@
 import 'package:demo/Models/auth_models.dart';
 import 'package:dio/dio.dart';
-import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class AuthServices {

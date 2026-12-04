@@ -1,12 +1,10 @@
-import 'dart:nativewrappers/_internal/vm/bin/vmservice_io.dart';
-
 import 'package:flutter/material.dart';
 
-class MyWidget extends StatelessWidget {
+class CustomToDo extends StatelessWidget {
   final String text;
   final VoidCallback onEdit;
   final VoidCallback onDelete;
-  const MyWidget({
+  const CustomToDo({
     super.key,
     required this.text,
     required this.onEdit,
